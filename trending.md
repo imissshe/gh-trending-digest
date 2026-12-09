@@ -1,49 +1,49 @@
 # GitHub Trending
 
-_Updated 2026-12-08 11:40 UTC_
+_Updated 2026-12-09 12:23 UTC_
 
 ## 今日 / Today
 
 | # | Repository | Language | ⭐ Stars | 📈 Gained | Description |
 |---|---|---|---:|---:|---|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 9,561 | +1,704 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 12,378 | +1,416 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 21,152 | +1,182 | The Open Standard for Generative UI |
-| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 8,894 | +713 | Autonomous Hacking Agent for Red Team |
-| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | 4,351 | +616 | Local inference engine optimized for NVIDIA Blackwell |
-| 6 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | JavaScript | 32,527 | +576 | Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. |
-| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 82,347 | +464 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| 8 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 61,980 | +400 | Chrome DevTools for coding agents |
-| 9 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 22,002 | +241 | - |
-| 10 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Python | 82,133 | +219 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 14,025 | +1,585 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 2 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 66,951 | +1,563 | Hindsight: Agent Memory That Learns |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 9,506 | +602 | Autonomous Hacking Agent for Red Team |
+| 4 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 62,597 | +577 | Chrome DevTools for coding agents |
+| 5 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | TypeScript | 83,627 | +470 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
+| 6 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | TypeScript | 5,760 | +463 | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. |
+| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 82,685 | +344 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 8 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 20,284 | +282 | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow |
+| 9 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | Python | 9,366 | +241 | Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. |
+| 10 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 9,326 | +217 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. |
 
 ## 本周 / This week
 
 | # | Repository | Language | ⭐ Stars | 📈 Gained | Description |
 |---|---|---|---:|---:|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | 165,254 | +15,894 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 2 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | - | 137,173 | +6,680 | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
-| 3 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 80,618 | +4,403 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
-| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 82,176 | +3,959 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| 5 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | 23,208 | +3,834 | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
-| 6 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | C++ | 12,630 | +2,738 | A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 |
-| 7 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | 46,345 | +2,245 | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
-| 8 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 22,002 | +2,146 | - |
-| 9 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 12,378 | +2,079 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 10 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 33,280 | +1,977 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | 168,367 | +17,137 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | 58,406 | +8,036 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| 3 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | - | 137,902 | +7,273 | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 21,908 | +5,688 | The Open Standard for Generative UI |
+| 5 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | JavaScript | 106,589 | +4,283 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 82,620 | +3,692 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 14,025 | +3,172 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 8 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | C++ | 12,984 | +2,514 | A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 |
+| 9 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 33,456 | +2,408 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 10 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 22,408 | +2,300 | - |
 
 ## 本月 / This month
 
 | # | Repository | Language | ⭐ Stars | 📈 Gained | Description |
 |---|---|---|---:|---:|---|
-| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | 92,979 | +42,034 | The best way to control Claude Code, Codex and more from any computer or phone |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 36,556 | +31,033 | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 334,735 | +24,541 | An agentic skills framework & software development methodology that works. |
-| 4 | [meta/astryx](https://github.com/meta/astryx) | TypeScript | 35,467 | +20,751 | An open source design system that's fully customizable and agent ready |
-| 5 | [anthropics/skills](https://github.com/anthropics/skills) | Python | 205,721 | +17,676 | Public repository for Agent Skills |
-| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 82,176 | +15,187 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| 7 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 71,879 | +13,558 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| 8 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 76,039 | +11,195 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 9 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Python | 15,112 | +10,248 | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |
-| 10 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Python | 76,777 | +9,253 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. |
+| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | 94,139 | +41,921 | The best way to control Claude Code, Codex and more from any computer or phone |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 36,884 | +31,462 | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 335,253 | +24,572 | An agentic skills framework & software development methodology that works. |
+| 4 | [meta/astryx](https://github.com/meta/astryx) | TypeScript | 35,676 | +20,739 | An open source design system that's fully customizable and agent ready |
+| 5 | [anthropics/skills](https://github.com/anthropics/skills) | Python | 206,164 | +17,301 | Public repository for Agent Skills |
+| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 82,620 | +15,596 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| 7 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 72,128 | +13,760 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| 8 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 76,216 | +11,339 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| 9 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Python | 15,344 | +10,400 | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |
+| 10 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | TypeScript | 15,549 | +9,048 | A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration. |
 
